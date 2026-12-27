@@ -1,1 +1,1 @@
-# No third-party dependencies yet.
+# No third-party dependencies yet. Add each one only when first needed.
